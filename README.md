@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://giphy.com/gifs/cat-pixel-art-glas2022-coaZJuocefZvhGs1Dv"><img src="https://media.giphy.com/media/coaZJuocefZvhGs1Dv/giphy.gif" width="560" alt="Animated nighttime pixel art with a cat" /></a>
-  <h1>✦ KaramDev ✦</h1>
+  <img src="https://giffiles.alphacoders.com/217/217729.gif" width="100%" alt="Animated pixel-art nighttime landscape banner" />
+  <h1>✦ Karam ✦</h1>
   <p><samp>GAME DEVELOPMENT · DESIGN · SOFTWARE</samp></p>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1600&color=D6B778&center=true&vCenter=true&width=480&lines=Building+little+worlds.;Making+pixels+feel+alive.;Creating+with+curiosity." alt="Building little worlds. Making pixels feel alive. Creating with curiosity." />
 </div>☾ Somewhere between art & code
 <a href="https://giphy.com/gifs/art-pixel-retro-9T4bzIHzqZQNFSM2hl"><img align="right" width="210" src="https://media.giphy.com/media/9T4bzIHzqZQNFSM2hl/giphy.gif" alt="Animated retro pixel-art cat" /></a>
 
-Hey, I'm KaramDev — a developer, product designer and visual artist who enjoys making interactive things with a little personality.
+Hey, I'm Karam — a developer, product designer and visual artist who enjoys making interactive things with a little personality.
 
 My interests range from game mechanics and multiplayer systems to expressive interfaces, motion and software architecture. I like the space where technical problem-solving meets creative experimentation.
 <br clear="all" />✧ Choose your path
@@ -23,5 +23,5 @@ My interests range from game mechanics and multiplayer systems to expressive int
 </table><div align="center">
   <a href="https://giphy.com/gifs/weirdcats-weird-cat-cats-weirdcats-meme-hUEa15fYLNZMVmrGzs"><img src="https://media.giphy.com/media/hUEa15fYLNZMVmrGzs/giphy.gif" width="180" alt="Sleepy animated cat" /></a>
   <p><samp>stay curious. make cool stuff. ✦</samp></p>
-  <sub>GIFs linked to their original GIPHY pages.</sub>
+  <sub>GIFs linked to their original sources.</sub>
 </div>
