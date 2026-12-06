@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="[https://giffiles.alphacoders.com/217/217729.gif](https://i.pinimg.com/originals/bd/56/5d/bd565dcc0a556add0b0a0ed6b26d686e.gif)" width="100%" alt="Animated pixel-art nighttime landscape banner" />
+  <img src="https://i.pinimg.com/originals/bd/56/5d/bd565dcc0a556add0b0a0ed6b26d686e.gif" width="100%" alt="Animated pixel-art nighttime landscape banner" />
   <h1>✦ Karam ✦</h1>
   <p><samp>GAME DEVELOPMENT · DESIGN · SOFTWARE</samp></p>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1600&color=D6B778&center=true&vCenter=true&width=480&lines=Building+little+worlds.;Making+pixels+feel+alive.;Creating+with+curiosity." alt="Building little worlds. Making pixels feel alive. Creating with curiosity." />
